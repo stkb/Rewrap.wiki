@@ -6,6 +6,14 @@ Rewrap's main command has the default keybinding `Alt+Q`. If you want to change 
 }
 ```
 
+### Custom column command ###
+To add a keybinding for the **Wrap Comment / Text at column...** command, use its `rewrap.rewrapCommentAt` id:
+```json5```
+{ 
+  "key": "alt+shift+q", "command": "rewrap.rewrapCommentAt"
+}
+```
+
 ## Old keybinding
 
 The original keybinding for Rewrap was `Ctrl+K Ctrl+W`, but this has been deprecated and may be removed in the future.
