@@ -1,6 +1,7 @@
-Add these settings to your [user or workspace settings file](https://code.visualstudio.com/docs/customization/userandworkspace). (File -> Preferences -> User Settings).
+Add these settings to your [user or workspace settings file](https://code.visualstudio.com/docs/getstarted/settings). (File -> Preferences -> Settings).
 
-Additionally, all settings work with the [Language-specific settings](https://code.visualstudio.com/updates/v1_9#_language-specific-settings) feature added in vscode 1.9 ([see below](#language-specific-settings)).
+Additionally, all settings work with the [Language-specific settings](https://code.visualstudio.com/updates/v1_9#_language-specific-settings) feature added in VSCode 1.9 ([see below](#language-specific-settings)).
+
 
 ### Wrapping width ###
 
@@ -12,7 +13,7 @@ You can set the column to wrap at directly with the `rewrap.wrappingColumn` sett
 }
 ```
 
-However maybe you already have rulers set up in vscode. In this case you don't need the above setting; rewrap will use the first value in the list of rulers.
+However maybe you already have rulers set up in VSCode. In this case you don't need the above setting; Rewrap will use the first value in the list of rulers.
 ``` json5
 {
   // Also wraps after 72 characters
@@ -20,19 +21,49 @@ However maybe you already have rulers set up in vscode. In this case you don't n
 }
 ```
 
-Thirdly, if neither of the above two settings are present, vscode's `"editor.wrappingColumn"` setting is used if set.
+Thirdly, if neither of the above two settings are present, VSCode's `"editor.wordWrapColumn"` setting is used. This has a default of 80.
 
-Finally, a default value of `80` is used if no other settings are found.
+
+### Wrapping whole or parts of comments ###
+
+With `wholeComment:true` (default), Rewrap will wrap a whole comment block when a text cursor is inside it. This is how Rewrap has traditionally behaved.
+
+``` json5
+{
+  "rewrap.wholeComment": true
+}
+```
+[[/images/wholeCommentTrue.png|wholeComment: true]]
+
+But with `wholeComment:false`, Rewrap will only wrap that paragraph within the comment.
+
+``` json5
+{
+  "rewrap.wholeComment": false
+}
+```
+
+[[/images/wholeCommentFalse.png|wholeComment: false]]
+(Here the second paragraph is not wrapped)
+
+**Note:** This setting only affects empty selections. If you make a selection, Rewrap will always wrap just the selected lines.
+
 
 ### Double sentence spacing ###
 
-The wrap/fill commands in Vim and Emacs have another feature, where if lines end with a period (or ? or !), two spaces will be added after that sentence when the paragraph is rewrapped. This is not enabled by default in rewrap, but you can enable it with a setting.
+The wrap/fill commands in Vim and Emacs have another feature, where if lines end with a period (or ? or !), two spaces will be added after that sentence when the paragraph is re-wrapped. This is not enabled by default, but you can enable it with a setting.
 
 ``` json5
 {
   "rewrap.doubleSentenceSpacing": true
 }
 ```
+
+### Reformat (expermental) ###
+
+This is an experimental setting that reformats paragraph indents when wrapping. 
+[More info here](https://github.com/stkb/Rewrap/blob/master/specs/Detail/Indents-Reformat.md).
+
 
 ## Language-specific settings ##
 
@@ -50,6 +81,8 @@ This example sets the wrapping at column 72 for Python, with doubleSentenceSpaci
   }
 }
 ```
+
+VSCode has a helper command for adding language sections to your settings file: press F1 and search for `Preferences: Configure Language Specific Settings...`.
 
 Notes:
 - Language-specific settings for extensions are not officially supported in vscode yet, so you will get some warnings in the settings.json file, but it will still work.
