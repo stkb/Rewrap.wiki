@@ -106,3 +106,5 @@ code, and only the comments will be processed (the code is untouched). You can
 ----
 
 More information on the specifics is available [here](https://github.com/stkb/Rewrap/blob/master/specs/Basics/README.md).
+
+In general everything should just work as expected, so if it doesn't, [please file an issue](https://github.com/stkb/Rewrap/issues)!
