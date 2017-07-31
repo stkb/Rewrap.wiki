@@ -11,12 +11,12 @@ Set the column for wrapping; eg: a value of `80` will wrap after 80 characters.
 With "Wrap whole comments" set to `true` (default), Rewrap will wrap a whole comment block when
 a text cursor is inside it.
 
-[[/images/wholeCommentTrue.png|wholeComment: true]]
+<img src="/stkb/Rewrap/wiki/images/wholeCommentTrue.png" width="500" alt="wholeComment: true" />
 
 But set to `false`, Rewrap will only wrap that paragraph within the
 comment.
 
-[[/images/wholeCommentFalse.png|wholeComment: false]]\
+<img src="/stkb/Rewrap/wiki/images/wholeCommentFalse.png" width="500" alt="wholeComment: true" />\
 (Here the second paragraph is not wrapped)
 
 **Note:** This setting only affects empty selections. You can always manually
