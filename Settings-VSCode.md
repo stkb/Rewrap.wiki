@@ -53,8 +53,7 @@ comment.
 }
 ```
 
-<img src="/stkb/Rewrap/wiki/images/wholeCommentFalse.png" width="500" alt="wholeComment: false" />
-\
+<img src="/stkb/Rewrap/wiki/images/wholeCommentFalse.png" width="500" alt="wholeComment: false" />\
 (Here the second paragraph is not wrapped)
 
 **Note:** This setting only affects empty selections. You can always manually
