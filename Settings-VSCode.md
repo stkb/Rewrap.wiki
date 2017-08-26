@@ -73,7 +73,7 @@ with a setting.
 }
 ```
 
-### Reformat (expermental) ###
+### Reformat (experimental) ###
 
 This is an experimental setting that reformats paragraph indents when wrapping.
 [More info
