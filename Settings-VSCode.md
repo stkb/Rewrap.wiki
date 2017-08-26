@@ -18,14 +18,7 @@ setting. This takes precedence over other options.
 }
 ```
 
-However maybe you already have rulers set up in VSCode. In this case you don't
-need the above setting; Rewrap will use the first value in the list of rulers.
-``` json5
-{
-  // Also wraps after 72 characters
-  "editor.rulers": [72, 80]
-}
-```
+Alternatively, you [can wrap to rulers](#wrapping-to-rulers).
 
 Thirdly, if neither of the above two settings are present, VSCode's
 `"editor.wordWrapColumn"` setting is used. This has a default of 80.
@@ -107,3 +100,21 @@ Notes:
   will still work.
 - Be aware that a global `rewrap.wrappingColumn` setting will take precedence
   over a language-specific `editor.rulers` setting.
+
+## Wrapping to rulers ##
+
+To enable wrapping to rulers, the `rewrap.wrappingColumn` setting must **not** be set.
+
+If you have a ruler set up in VSCode, Rewrap will wrap to that ruler. If you have multiple rulers, you can choose which ruler to wrap to while editing.
+
+Just press Alt+Q multiple times to wrap to each ruler in turn. The ruler chosen is then remembered for that document for the rest of the session.
+
+It cycles through the rulers in the order in which they appear in settings; so if you have a most commonly used ruler, you probably want to put that first.
+
+``` json5
+{
+  "editor.rulers": [80, 72, 100]
+}
+```
+
+Like all other settings, rulers can also be set per-language.
