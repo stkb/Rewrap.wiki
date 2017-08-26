@@ -32,7 +32,7 @@ paragraph is re-wrapped. Enabling this adds this feature.
 [More info here](https://github.com/stkb/Rewrap/blob/master/specs/Basics/7-OtherFeatures.md#doublesentencespacing)
 
 
-### Reformat (expermental) ###
+### Reformat (experimental) ###
 
 This is an experimental setting that reformats paragraph indents when wrapping.
 [More info
