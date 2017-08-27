@@ -48,6 +48,8 @@ Per-language settings can be added by clicking on the "Add..." button at the end
 
 ## Wrapping to rulers ##
 
+<img src="/stkb/Rewrap/wiki/images/wcempty.png" width="400" alt="Wrapping column: empty" />
+
 To enable wrapping to rulers, the "Wrapping column" setting must be left blank.
 
 Visual Studio doesn't come with a rulers feature, but you can use the extension [Editor Guidelines](https://marketplace.visualstudio.com/items?itemName=PaulHarrington.EditorGuidelines) to add them. With a guideline added in the editor, Rewrap will wrap to it. If you have multiple rulers, you can choose which ruler to wrap to while editing.
