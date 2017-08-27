@@ -107,9 +107,9 @@ To enable wrapping to rulers, the `rewrap.wrappingColumn` setting must **not** b
 
 If you have a ruler set up in VSCode, Rewrap will wrap to that ruler. If you have multiple rulers, you can choose which ruler to wrap to while editing.
 
-Just press Alt+Q multiple times to wrap to each ruler in turn. The ruler chosen is then remembered for that document for the rest of the session.
+<img src="/stkb/Rewrap/wiki/images/rulers1.gif" width="700" alt="cycles through rulers" />
 
-It cycles through the rulers in the order in which they appear in settings; so if you have a most commonly used ruler, you probably want to put that first.
+Just press Alt+Q multiple times to wrap to each ruler in turn. The ruler chosen is then remembered for that document for the rest of the session. It cycles through the rulers in the order in which they appear in settings; so if you have a most commonly used ruler, you probably want to put that first.
 
 ``` json5
 {
