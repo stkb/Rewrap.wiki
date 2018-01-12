@@ -1,4 +1,4 @@
-Auto-wrap works like the [auto-fill mode in Emacs](https://www.gnu.org/software/emacs/manual/html_node/emacs/Auto-Fill.html). When pressing \<space\> or \<enter\> after the cursor is past the wrapping column, that line is wrapped onto the next.
+Auto-wrap works like the [auto-fill mode](https://www.gnu.org/software/emacs/manual/html_node/emacs/Auto-Fill.html) in Emacs. When pressing \<space\> or \<enter\> after the cursor is past the wrapping column, that line is wrapped onto the next.
 
 Like in Emacs function, auto-wrap does not attempt to re-flow the entire paragraph; it only adds a break in the current line. It's handy when typing new text, but won't automatically fix a paragraph after inserting/removing text. For this you can always do an `alt+q` again after making edits.*
 
