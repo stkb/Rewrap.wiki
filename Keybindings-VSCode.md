@@ -14,6 +14,16 @@ To add a keybinding for the **Wrap Comment / Text at column...** command, use it
 }
 ```
 
+### Auto-wrap command ###
+To add a keybinding for the auto-wrap toggle, use the command ID `rewrap.toggleAutoWrap`.
+
+```json5
+{
+    "key": "shift+alt+q", "command": "rewrap.toggleAutoWrap"
+}
+```
+
+
 ## Old keybinding
 
 The original keybinding for Rewrap was `Ctrl+K Ctrl+W`, but this has been removed in favor of `Alt+Q`.
