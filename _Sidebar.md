@@ -1,4 +1,8 @@
 * [[Features]]
   * [[Auto wrap]]
-* Settings for [[VSCode|Settings-VSCode]] or [[Visual Studio|Settings-Visual-Studio]]
-* Keybindings for [[VSCode|Keybindings-VSCode]] or [[Visual Studio|Keybindings-Visual-Studio]]
+* Settings 
+  * [[VSCode|Settings-VSCode]]
+  * [[Visual Studio|Settings-Visual-Studio]]
+* Keybindings 
+  * [[VSCode|Keybindings-VSCode]]
+  * [[Visual Studio|Keybindings-Visual-Studio]]
