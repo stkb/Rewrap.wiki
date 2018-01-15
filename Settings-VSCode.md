@@ -34,7 +34,7 @@ a text cursor is inside it. This is how Rewrap has traditionally behaved.
   "rewrap.wholeComment": true
 }
 ```
-<img src="/stkb/Rewrap/wiki/images/wholeCommentTrue.png" width="500" alt="wholeComment: true" />
+<img src="/stkb/Rewrap/wiki/images/wholeCommentTrue.png" width="400" alt="wholeComment: true" />
 
 
 But with `wholeComment:false`, Rewrap will only wrap that paragraph within the
@@ -46,7 +46,7 @@ comment.
 }
 ```
 
-<img src="/stkb/Rewrap/wiki/images/wholeCommentFalse.png" width="500" alt="wholeComment: false" />\
+<img src="/stkb/Rewrap/wiki/images/wholeCommentFalse.png" width="400" alt="wholeComment: false" />\
 (Here the second paragraph is not wrapped)
 
 **Note:** This setting only affects empty selections. You can always manually
