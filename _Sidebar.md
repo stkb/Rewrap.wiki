@@ -6,3 +6,4 @@
 * Keybindings 
   * [[VSCode|Keybindings-VSCode]]
   * [[Visual Studio|Keybindings-Visual-Studio]]
+* [[Pre-release versions]]
