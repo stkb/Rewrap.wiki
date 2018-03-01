@@ -1,4 +1,4 @@
-Pre-release versions can be tested by manually downloading and installing the .vsix file published on the release page.
+You can test pre-release versions manually by downloading and installing the .vsix file published on the release page.
 
 After the final version is released to the marketplace, VSCode will automatically update to it, and you'll be back to stable versions.
 
