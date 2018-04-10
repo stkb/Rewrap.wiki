@@ -1,12 +1,11 @@
-You can test pre-release versions manually by downloading and installing the .vsix file published on the release page.
+You can test pre-release (beta) versions manually by downloading and installing the .vsix file published on the release page.
 
-After the final version is released to the marketplace, VSCode will automatically update to it, and you'll be back to stable versions.
+You can stick with the beta version until the final version is released to the marketplace. When this happens, you don't have to worry about uninstalling the beta. VSCode will automatically update to the released version, and you'll be back to stable versions.
 
 ### To download/install ###
 
 1. Download the .vsix file from the "Assets" section of the release page (something like `rewrap-x.x.x-beta.vsix`)
-2. In the extensions sidebar in VSCode (`ctrl+shift+x`), go to the "..." menu and "Install from VSIX...". Choose the downloaded .vsix file.
-3. VSCode will install the beta version of the extension and prompt to restart/reload.
+2. In VSCode, press `F1` and run the command `Extensions: Install from VSIX...`. Choose the downloaded .vsix file. 
+3. The beta version will be installed and you'll be prompted to restart/reload.
 
-Thanks to a recent change in VSCode, it's no longer necessary to uninstall the main versions before installing a beta, nor uninstalling a beta version before re-installing from the marketplace.
 
