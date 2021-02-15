@@ -1,3 +1,5 @@
+<table><tr><td><b>Documentation has been moved to <a href="https://stkb.github.io/Rewrap">https://stkb.github.io/Rewrap</a>. This wiki is no longer maintained and may be out of date.</b></td></tr></table>
+
 Auto-wrap works like the [auto-fill mode](https://www.gnu.org/software/emacs/manual/html_node/emacs/Auto-Fill.html) in Emacs. When pressing \<space\> or \<enter\> after the cursor is past the wrapping column, that line is wrapped onto the next.
 
 <img src="/stkb/Rewrap/wiki/images/autoWrapExample.gif" width="400" alt="Auto-wrap" />

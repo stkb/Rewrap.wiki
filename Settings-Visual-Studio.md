@@ -1,3 +1,5 @@
+<table><tr><td><b>Documentation has been moved to <a href="https://stkb.github.io/Rewrap">https://stkb.github.io/Rewrap</a>. This wiki is no longer maintained and may be out of date.</b></td></tr></table>
+
 Options are available in the standard Options dialog (Tools -> Options) under
 the "Rewrap" category.
 
@@ -59,4 +61,5 @@ Visual Studio doesn't come with a rulers feature, but you can use the extension 
 
 Just press Alt+Q multiple times to wrap to each ruler in turn. The ruler chosen is then remembered for that document for the rest of the session. It cycles through the rulers in the order in which they were added.
 
-The multiple rulers feature is particularly useful in Visual Studio, where unlike VSCode, you can't have different rulers for different file types.
+The multiple rulers feature is particularly useful in Visual Studio, where
+unlike VSCode, you can't have different rulers for different file types.

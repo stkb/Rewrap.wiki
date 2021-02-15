@@ -1,3 +1,5 @@
+<table><tr><td><b>Documentation has been moved to <a href="https://stkb.github.io/Rewrap">https://stkb.github.io/Rewrap</a>. This wiki is no longer maintained and may be out of date.</b></td></tr></table>
+
 Add these settings to your [user or workspace settings
 file](https://code.visualstudio.com/docs/getstarted/settings). (File ->
 Preferences -> Settings).

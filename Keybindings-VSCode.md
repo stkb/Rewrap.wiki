@@ -1,3 +1,5 @@
+<table><tr><td><b>Documentation has been moved to <a href="https://stkb.github.io/Rewrap">https://stkb.github.io/Rewrap</a>. This wiki is no longer maintained and may be out of date.</b></td></tr></table>
+
 Rewrap's main command has the default keybinding `Alt+Q`. If you want to change it to something else, add something like this to your [keybindings.json](https://code.visualstudio.com/docs/customization/keybindings#_customizing-shortcuts) file. For example for `Ctrl+Shift+Q`:
 
 ```json5

@@ -1,3 +1,5 @@
+<table><tr><td><b>Documentation has been moved to <a href="https://stkb.github.io/Rewrap">https://stkb.github.io/Rewrap</a>. This wiki is no longer maintained and may be out of date.</b></td></tr></table>
+
 This page gives a brief overview of features.
 
 Put the text cursor in a comment block and hit `Alt+Q` to re-wrap the contents to
@@ -107,4 +109,5 @@ code, and only the comments will be processed (the code is untouched). You can
 
 More information on the specifics is available [here](https://github.com/stkb/Rewrap/blob/master/specs/Basics/README.md).
 
-In general everything should just work as expected, so if it doesn't, [please file an issue](https://github.com/stkb/Rewrap/issues)!
+In general everything should just work as expected, so if it doesn't, [please
+file an issue](https://github.com/stkb/Rewrap/issues)!
